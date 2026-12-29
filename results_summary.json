@@ -1,0 +1,134 @@
+{
+  "final_clf_table": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8018,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.6301
+    },
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 0.7273,
+      "Precision": 0.3219,
+      "Recall": 0.3456,
+      "F1": 0.3333,
+      "ROC-AUC": 0.6131
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8018,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5747
+    },
+    {
+      "Model": "KNN",
+      "Accuracy": 0.8018,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5406
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.6809,
+      "Precision": 0.2208,
+      "Recall": 0.2442,
+      "F1": 0.2319,
+      "ROC-AUC": 0.5162
+    },
+    {
+      "Model": "Random Forest (tuned, class_weight=balanced, thr=0.44)",
+      "Accuracy": 0.5155,
+      "Precision": 0.241,
+      "Recall": 0.6774,
+      "F1": 0.3555,
+      "ROC-AUC": 0.6174
+    }
+  ],
+  "final_reg_table": [
+    {
+      "Model": "Linear Regression",
+      "R2": 0.0698,
+      "RMSE": 10.8901,
+      "MAE": 8.764
+    },
+    {
+      "Model": "Random Forest",
+      "R2": 0.042,
+      "RMSE": 11.0515,
+      "MAE": 8.8996
+    },
+    {
+      "Model": "KNN",
+      "R2": -0.0309,
+      "RMSE": 11.4641,
+      "MAE": 9.1773
+    },
+    {
+      "Model": "Decision Tree",
+      "R2": -1.0735,
+      "RMSE": 16.2589,
+      "MAE": 13.1858
+    },
+    {
+      "Model": "Random Forest (tuned)",
+      "R2": 0.0525,
+      "RMSE": 10.9909,
+      "MAE": 8.8544
+    }
+  ],
+  "top10_impurity": {
+    "credit_score": 0.0884,
+    "debt_to_income_ratio": 0.0775,
+    "annual_income": 0.0606,
+    "income_to_loan_ratio": 0.0571,
+    "inquiry_dti_interaction": 0.0541,
+    "macroeconomic_index": 0.0533,
+    "loan_to_collateral_ratio": 0.0513,
+    "interest_rate": 0.0492,
+    "collateral_value": 0.0477,
+    "loan_amount_requested": 0.0455
+  },
+  "top10_permutation": {
+    "previous_default_flag": 0.033,
+    "debt_to_income_ratio": 0.0272,
+    "credit_score": 0.0238,
+    "loan_to_collateral_ratio": 0.0108,
+    "employment_type_Unemployed": 0.0099,
+    "macroeconomic_index": 0.0064,
+    "annual_income": 0.004,
+    "age": 0.0031,
+    "num_dependents": 0.0024,
+    "inquiry_dti_interaction": 0.0023
+  },
+  "best_threshold": 0.44000000000000006,
+  "best_rf_clf_params": {
+    "max_depth": 8,
+    "min_samples_leaf": 3,
+    "n_estimators": 250
+  },
+  "best_rf_reg_params": {
+    "max_depth": 8,
+    "min_samples_leaf": 3,
+    "n_estimators": 150
+  },
+  "imbalance_ratio": 4.0691244239631335,
+  "rows_raw": 5566,
+  "rows_clean": 5500,
+  "target_check": {
+    "accuracy": 0.5154545454545455,
+    "accuracy_target": 0.84,
+    "roc_auc": 0.6173758291538586,
+    "roc_auc_target": 0.8,
+    "recall": 0.6774193548387096,
+    "recall_target": 0.65,
+    "r2": 0.05248922402743428,
+    "r2_target": 0.72,
+    "rmse": 10.990883552719552,
+    "rmse_target": 9.0
+  }
+}
